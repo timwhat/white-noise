@@ -1,5 +1,5 @@
 # white-noise
-My first attempt at a 1lb Competitive Control &amp; Drisk Spinner Combat robot to compete in botbrawl!  
+My first attempt at a 1lb Competitive Control &amp; Drisk Spinner Combat robot to learn more about the combat robotics sport, in addition to advancing my knowledge in robotics!
 
 # Images
 
@@ -93,11 +93,13 @@ It's important to counter other robot archetypes to prevent anyweakness in this 
 | | | | | 41.35 | 9.107929515 | | | |
 | | With Chassis | | | 446.55428 | | | | |
 
+Everything 3D printed will be printed by me (Hackclub note)
+
 # Wiring Diagram
 
 ![wiring](IMGS/aug6WiringDiagram.png)
 
-# Print/Mold Instructions 
+# Print/Mold Instructions/Onshape link
 [WIP]
 in [here](CAD/README.md)
 
